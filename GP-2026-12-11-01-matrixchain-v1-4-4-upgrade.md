@@ -22,7 +22,7 @@ This proposal upgrades the Enjin Matrixchain runtime from v1.4.3 to v1.4.4. v1.4
 
 ## Motion
 
-Dispatch the whitelisted call `system.authorizeUpgrade(0xcacf746ceb87828ab11bb8079425b081108c4d8cfc9b9d3c824f4d85fe5ce4ec)` as Root, 100 blocks after this referendum is approved. The authorized code is then applied with `system.applyAuthorizedUpgrade(code)`, and v1.4.4 takes effect about 26 Relaychain blocks (under 3 minutes) later.
+Dispatch the whitelisted call `system.authorizeUpgrade(0xcacf746ceb87828ab11bb8079425b081108c4d8cfc9b9d3c824f4d85fe5ce4ec)` as Root, 100 blocks after this referendum is approved.
 
 | Field | Value |
 |---|---|
