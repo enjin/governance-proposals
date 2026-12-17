@@ -6,7 +6,7 @@ Proposal ID: GP-2026-12-11-01
 
 ## Summary
 
-This proposal upgrades the Enjin Matrixchain runtime from v1.4.3 to v1.4.4. v1.4.4 is a security release fast-tracked through the Enjin Fellowship. The upgrade is whitelisted by Fellowship referendum #0 on Enjin Matrixchain and enacted by this referendum on the Whitelisted Caller track. It takes effect at Matrixchain block 12,765,400, estimated at 14:00 UTC on Friday 18 December 2026. Enjin Relaychain is not affected.
+This proposal upgrades the Enjin Matrixchain runtime from v1.4.3 to v1.4.4. v1.4.4 is a security release fast-tracked through the Enjin Fellowship. The upgrade is whitelisted by Fellowship referendum #0 on Enjin Matrixchain and enacted by this referendum on the Whitelisted Caller track. It takes effect at Matrixchain block 12,768,800, estimated at 16:00 UTC on Friday 18 December 2026. Enjin Relaychain is not affected.
 
 > **Action required.** Sign transactions with transaction version 17 from the upgrade. Services that sign fuel tank dispatches for rule sets that require a signature must update their signer before the upgrade. Load the v1.4.4 metadata to decode listings, proxies and events. No node update is needed.
 
